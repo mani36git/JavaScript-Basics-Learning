@@ -148,7 +148,7 @@
         remark = "Invaild Grade";
 }
 
-      console.log("marks:",marks);--
+      console.log("marks:",marks);
       console.log("grade:",grade);
       console.log("result:",result);
       console.log("remark:",remark);
