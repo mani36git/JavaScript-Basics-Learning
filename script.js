@@ -106,49 +106,96 @@
     //  }
 
 
-    let marks = 75;
-     marks +=5;
+//     let marks = 75;
+//      marks +=5;
 
-    let grade;
+//     let grade;
 
-    if(marks >=90 && marks <= 100){
-        grade= "A";
-    }
-    else if(marks >= 70){
-        grade= "B";
-    }
-    else if(marks >= 50){
-        grade= "C";
-    }
-    else{
-        grade= "F";
-    }
+//     if(marks >=90 && marks <= 100){
+//         grade= "A";
+//     }
+//     else if(marks >= 70){
+//         grade= "B";
+//     }
+//     else if(marks >= 50){
+//         grade= "C";
+//     }
+//     else{
+//         grade= "F";
+//     }
 
-   let result = marks >= 50? "pass" : "fail";
+//    let result = marks >= 50? "pass" : "fail";
 
-   let remark;
-   switch(grade){
-       case "A":
-       remark = "Excellent";
-       break;
+//    let remark;
+//    switch(grade){
+//        case "A":
+//        remark = "Excellent";
+//        break;
    
-       case "B":
-       remark = "Good";
-       break;
+//        case "B":
+//        remark = "Good";
+//        break;
 
-       case "C":
-       remark = "Average";
-       break;
+//        case "C":
+//        remark = "Average";
+//        break;
 
-       case "F":
-       remark = "Needs Improvement";
-       break;
+//        case "F":
+//        remark = "Needs Improvement";
+//        break;
 
-     default:
-        remark = "Invaild Grade";
-}
+//      default:
+//         remark = "Invaild Grade";
+// }
 
-      console.log("marks:",marks);
-      console.log("grade:",grade);
-      console.log("result:",result);
-      console.log("remark:",remark);
+//       console.log("marks:",marks);
+//       console.log("grade:",grade);
+//       console.log("result:",result);
+//       console.log("remark:",remark);
+
+
+//function
+
+        // function userDeatils(Name,mobileno,Age,Qualification){
+        //     console.log("Name:",Name);
+        //     console.log("mobileno:",mobileno);
+        //     console.log("Age:",Age);
+        //     console.log("Qualification:",Qualification);
+        // }
+        // userDeatils("mani","9751791234","26","Bsc");
+
+        // function PrintRange(num){
+        //     for(let i=1; i<=num; i++){
+        //         console.log(i);
+        //     }
+        // }
+        // PrintRange(60000)
+
+
+        function add(){
+
+
+        }
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
